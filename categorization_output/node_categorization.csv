@@ -1,0 +1,620 @@
+node_id,functions,degree,is_supply,is_outlet,is_meas
+0,Connection,2,False,False,False
+1,Mixing/Junction,3,False,False,False
+2,"Terminal, Consumer/Outlet",1,False,True,False
+3,Mixing/Junction,3,False,False,False
+4,"Terminal, Consumer/Outlet",1,False,True,False
+5,Mixing/Junction,3,False,False,False
+6,"Terminal, Consumer/Outlet",1,False,True,False
+7,Mixing/Junction,3,False,False,False
+8,"Connection, Consumer/Outlet, Pressure Measurement, Temperature Measurement",2,False,True,True
+9,Mixing/Junction,3,False,False,False
+10,"Terminal, Consumer/Outlet, Pressure Measurement, Temperature Measurement",1,False,True,True
+11,"Connection, Pressure Measurement, Temperature Measurement",2,False,False,True
+12,Mixing/Junction,3,False,False,False
+13,Connection,2,False,False,False
+14,Connection,2,False,False,False
+15,Mixing/Junction,3,False,False,False
+16,"Terminal, Consumer/Outlet",1,False,True,False
+17,Mixing/Junction,3,False,False,False
+18,Terminal,1,False,False,False
+19,Mixing/Junction,3,False,False,False
+20,"Terminal, Consumer/Outlet",1,False,True,False
+21,Mixing/Junction,3,False,False,False
+22,Terminal,1,False,False,False
+23,Mixing/Junction,3,False,False,False
+24,Mixing/Junction,3,False,False,False
+25,"Terminal, Consumer/Outlet",1,False,True,False
+26,"Terminal, Consumer/Outlet",1,False,True,False
+27,Mixing/Junction,3,False,False,False
+28,Terminal,1,False,False,False
+29,Mixing/Junction,3,False,False,False
+30,Mixing/Junction,3,False,False,False
+31,"Terminal, Consumer/Outlet",1,False,True,False
+32,"Terminal, Consumer/Outlet",1,False,True,False
+33,Connection,2,False,False,False
+34,Connection,2,False,False,False
+35,Mixing/Junction,3,False,False,False
+36,Connection,2,False,False,False
+37,Mixing/Junction,3,False,False,False
+38,Mixing/Junction,3,False,False,False
+39,"Terminal, Consumer/Outlet",1,False,True,False
+40,Mixing/Junction,3,False,False,False
+41,Connection,2,False,False,False
+42,Mixing/Junction,3,False,False,False
+43,Connection,2,False,False,False
+44,Mixing/Junction,3,False,False,False
+45,Connection,2,False,False,False
+46,"Terminal, Consumer/Outlet",1,False,True,False
+47,"Terminal, Consumer/Outlet",1,False,True,False
+48,"Terminal, Consumer/Outlet",1,False,True,False
+49,"Mixing/Junction, Pressure Measurement, Temperature Measurement",3,False,False,True
+50,"Terminal, Pressure Measurement, Temperature Measurement",1,False,False,True
+51,Connection,2,False,False,False
+52,Mixing/Junction,3,False,False,False
+53,"Terminal, Consumer/Outlet",1,False,True,False
+54,Mixing/Junction,3,False,False,False
+55,Connection,2,False,False,False
+56,Mixing/Junction,3,False,False,False
+57,Terminal,1,False,False,False
+58,Mixing/Junction,3,False,False,False
+59,Connection,2,False,False,False
+60,"Terminal, Consumer/Outlet",1,False,True,False
+61,"Terminal, Consumer/Outlet",1,False,True,False
+62,Connection,2,False,False,False
+63,Connection,2,False,False,False
+64,"Terminal, Consumer/Outlet",1,False,True,False
+65,Connection,2,False,False,False
+66,Mixing/Junction,3,False,False,False
+67,Connection,2,False,False,False
+68,Terminal,1,False,False,False
+69,Connection,2,False,False,False
+70,"Terminal, Consumer/Outlet, Pressure Measurement, Temperature Measurement",1,False,True,True
+71,Connection,2,False,False,False
+72,Mixing/Junction,3,False,False,False
+73,"Terminal, Consumer/Outlet",1,False,True,False
+74,Mixing/Junction,3,False,False,False
+75,"Terminal, Consumer/Outlet",1,False,True,False
+76,Mixing/Junction,3,False,False,False
+77,"Terminal, Consumer/Outlet",1,False,True,False
+78,Mixing/Junction,3,False,False,False
+79,"Connection, Consumer/Outlet, Pressure Measurement, Temperature Measurement",2,False,True,True
+80,Mixing/Junction,3,False,False,False
+81,"Terminal, Consumer/Outlet, Pressure Measurement, Temperature Measurement",1,False,True,True
+82,"Connection, Pressure Measurement",2,False,False,True
+83,Mixing/Junction,3,False,False,False
+84,Connection,2,False,False,False
+85,Connection,2,False,False,False
+86,Mixing/Junction,3,False,False,False
+87,"Terminal, Consumer/Outlet",1,False,True,False
+88,Mixing/Junction,3,False,False,False
+89,Terminal,1,False,False,False
+90,Mixing/Junction,3,False,False,False
+91,"Terminal, Consumer/Outlet",1,False,True,False
+92,Mixing/Junction,3,False,False,False
+93,Terminal,1,False,False,False
+94,Mixing/Junction,3,False,False,False
+95,Mixing/Junction,3,False,False,False
+96,"Terminal, Consumer/Outlet",1,False,True,False
+97,"Terminal, Consumer/Outlet",1,False,True,False
+98,Mixing/Junction,3,False,False,False
+99,Terminal,1,False,False,False
+100,Mixing/Junction,3,False,False,False
+101,Mixing/Junction,3,False,False,False
+102,"Terminal, Consumer/Outlet",1,False,True,False
+103,"Terminal, Consumer/Outlet",1,False,True,False
+104,Connection,2,False,False,False
+105,Connection,2,False,False,False
+106,Mixing/Junction,3,False,False,False
+107,Connection,2,False,False,False
+108,Mixing/Junction,3,False,False,False
+109,Mixing/Junction,3,False,False,False
+110,"Terminal, Consumer/Outlet",1,False,True,False
+111,Mixing/Junction,3,False,False,False
+112,Connection,2,False,False,False
+113,Mixing/Junction,3,False,False,False
+114,Connection,2,False,False,False
+115,Mixing/Junction,3,False,False,False
+116,Connection,2,False,False,False
+117,"Terminal, Consumer/Outlet",1,False,True,False
+118,"Terminal, Consumer/Outlet",1,False,True,False
+119,"Terminal, Consumer/Outlet",1,False,True,False
+120,Connection,2,False,False,False
+121,"Mixing/Junction, Pressure Measurement",3,False,False,True
+122,"Terminal, Pressure Measurement",1,False,False,True
+123,Mixing/Junction,3,False,False,False
+124,"Terminal, Consumer/Outlet",1,False,True,False
+125,Mixing/Junction,3,False,False,False
+126,Connection,2,False,False,False
+127,Mixing/Junction,3,False,False,False
+128,Terminal,1,False,False,False
+129,Mixing/Junction,3,False,False,False
+130,Connection,2,False,False,False
+131,"Terminal, Consumer/Outlet",1,False,True,False
+132,"Terminal, Consumer/Outlet",1,False,True,False
+133,Connection,2,False,False,False
+134,Connection,2,False,False,False
+135,"Terminal, Consumer/Outlet",1,False,True,False
+136,Connection,2,False,False,False
+137,Mixing/Junction,3,False,False,False
+138,Connection,2,False,False,False
+139,Terminal,1,False,False,False
+140,Connection,2,False,False,False
+141,Mixing/Junction,3,False,False,False
+142,Mixing/Junction,3,False,False,False
+143,"Terminal, Consumer/Outlet",1,False,True,False
+144,Terminal,1,False,False,False
+145,Mixing/Junction,3,False,False,False
+146,Mixing/Junction,3,False,False,False
+147,Terminal,1,False,False,False
+148,"Terminal, Consumer/Outlet",1,False,True,False
+149,Connection,2,False,False,False
+150,Connection,2,False,False,False
+151,Terminal,1,False,False,False
+152,Terminal,1,False,False,False
+153,Terminal,1,False,False,False
+154,Terminal,1,False,False,False
+155,Mixing/Junction,3,False,False,False
+156,Mixing/Junction,3,False,False,False
+157,Mixing/Junction,3,False,False,False
+158,Mixing/Junction,3,False,False,False
+159,Connection,2,False,False,False
+160,Connection,2,False,False,False
+161,Connection,2,False,False,False
+162,Connection,2,False,False,False
+163,Mixing/Junction,3,False,False,False
+164,Mixing/Junction,3,False,False,False
+165,"Terminal, Consumer/Outlet",1,False,True,False
+166,"Terminal, Consumer/Outlet",1,False,True,False
+167,Connection,2,False,False,False
+168,Connection,2,False,False,False
+169,Connection,2,False,False,False
+170,Connection,2,False,False,False
+171,"Connection, Pressure Measurement, Temperature Measurement",2,False,False,True
+172,"Connection, Pressure Measurement, Temperature Measurement",2,False,False,True
+173,"Connection, Pressure Measurement, Temperature Measurement",2,False,False,True
+174,"Connection, Pressure Measurement",2,False,False,True
+175,"Terminal, Consumer/Outlet, Pressure Measurement, Temperature Measurement",1,False,True,True
+176,Mixing/Junction,3,False,False,False
+177,"Terminal, Consumer/Outlet",1,False,True,False
+178,Mixing/Junction,3,False,False,False
+179,"Terminal, Consumer/Outlet",1,False,True,False
+180,Connection,2,False,False,False
+181,Connection,2,False,False,False
+182,Connection,2,False,False,False
+183,Connection,2,False,False,False
+184,"Terminal, Main Supply (Inlet)",1,True,False,False
+185,"Terminal, Main Return (Outlet)",1,True,False,False
+186,Mixing/Junction,3,False,False,False
+187,"Terminal, Consumer/Outlet",1,False,True,False
+188,Mixing/Junction,3,False,False,False
+189,"Terminal, Consumer/Outlet",1,False,True,False
+190,Mixing/Junction,3,False,False,False
+191,Mixing/Junction,3,False,False,False
+192,"Terminal, Consumer/Outlet",1,False,True,False
+193,"Terminal, Consumer/Outlet",1,False,True,False
+194,Connection,2,False,False,False
+195,Connection,2,False,False,False
+196,Connection,2,False,False,False
+197,Connection,2,False,False,False
+198,Connection,2,False,False,False
+199,Connection,2,False,False,False
+200,Mixing/Junction,3,False,False,False
+201,Mixing/Junction,3,False,False,False
+202,Connection,2,False,False,False
+203,Connection,2,False,False,False
+204,Connection,2,False,False,False
+205,Connection,2,False,False,False
+206,Mixing/Junction,3,False,False,False
+207,"Terminal, Consumer/Outlet",1,False,True,False
+208,Mixing/Junction,3,False,False,False
+209,"Terminal, Consumer/Outlet",1,False,True,False
+210,Mixing/Junction,3,False,False,False
+211,"Terminal, Consumer/Outlet",1,False,True,False
+212,Mixing/Junction,3,False,False,False
+213,"Terminal, Consumer/Outlet",1,False,True,False
+214,Mixing/Junction,3,False,False,False
+215,Mixing/Junction,3,False,False,False
+216,"Terminal, Consumer/Outlet",1,False,True,False
+217,"Terminal, Consumer/Outlet",1,False,True,False
+218,Mixing/Junction,3,False,False,False
+219,Terminal,1,False,False,False
+220,Terminal,1,False,False,False
+221,Mixing/Junction,3,False,False,False
+222,Connection,2,False,False,False
+223,Connection,2,False,False,False
+224,Connection,2,False,False,False
+225,Connection,2,False,False,False
+226,Mixing/Junction,3,False,False,False
+227,"Terminal, Consumer/Outlet",1,False,True,False
+228,"Terminal, Consumer/Outlet",1,False,True,False
+229,Mixing/Junction,3,False,False,False
+230,Connection,2,False,False,False
+231,Connection,2,False,False,False
+232,"Terminal, Consumer/Outlet",1,False,True,False
+233,"Terminal, Consumer/Outlet",1,False,True,False
+234,Mixing/Junction,3,False,False,False
+235,Mixing/Junction,3,False,False,False
+236,"Terminal, Consumer/Outlet",1,False,True,False
+237,"Terminal, Consumer/Outlet",1,False,True,False
+238,"Terminal, Consumer/Outlet",1,False,True,False
+239,"Terminal, Consumer/Outlet",1,False,True,False
+240,Mixing/Junction,3,False,False,False
+241,Mixing/Junction,3,False,False,False
+242,Mixing/Junction,3,False,False,False
+243,Mixing/Junction,3,False,False,False
+244,Mixing/Junction,3,False,False,False
+245,Mixing/Junction,3,False,False,False
+246,Mixing/Junction,3,False,False,False
+247,Mixing/Junction,3,False,False,False
+248,Mixing/Junction,3,False,False,False
+249,Mixing/Junction,3,False,False,False
+250,Mixing/Junction,3,False,False,False
+251,Terminal,1,False,False,False
+252,Terminal,1,False,False,False
+253,Mixing/Junction,3,False,False,False
+254,Terminal,1,False,False,False
+255,Terminal,1,False,False,False
+256,Mixing/Junction,3,False,False,False
+257,"Terminal, Consumer/Outlet",1,False,True,False
+258,"Terminal, Consumer/Outlet",1,False,True,False
+259,Mixing/Junction,3,False,False,False
+260,Connection,2,False,False,False
+261,Connection,2,False,False,False
+262,"Terminal, Consumer/Outlet",1,False,True,False
+263,"Terminal, Consumer/Outlet",1,False,True,False
+264,"Terminal, Consumer/Outlet",1,False,True,False
+265,"Terminal, Consumer/Outlet",1,False,True,False
+266,"Terminal, Consumer/Outlet",1,False,True,False
+267,"Terminal, Consumer/Outlet",1,False,True,False
+268,Mixing/Junction,3,False,False,False
+269,Mixing/Junction,3,False,False,False
+270,"Terminal, Consumer/Outlet",1,False,True,False
+271,"Terminal, Consumer/Outlet",1,False,True,False
+272,"Terminal, Consumer/Outlet",1,False,True,False
+273,Mixing/Junction,3,False,False,False
+274,Mixing/Junction,3,False,False,False
+275,"Terminal, Consumer/Outlet",1,False,True,False
+276,Mixing/Junction,3,False,False,False
+277,Connection,2,False,False,False
+278,Mixing/Junction,3,False,False,False
+279,"Terminal, Consumer/Outlet",1,False,True,False
+280,Mixing/Junction,3,False,False,False
+281,"Terminal, Consumer/Outlet",1,False,True,False
+282,"Terminal, Consumer/Outlet",1,False,True,False
+283,"Terminal, Consumer/Outlet",1,False,True,False
+284,Mixing/Junction,3,False,False,False
+285,"Terminal, Consumer/Outlet",1,False,True,False
+286,Mixing/Junction,3,False,False,False
+287,"Terminal, Consumer/Outlet",1,False,True,False
+288,Connection,2,False,False,False
+289,Mixing/Junction,3,False,False,False
+290,Mixing/Junction,3,False,False,False
+291,Terminal,1,False,False,False
+292,Terminal,1,False,False,False
+293,Mixing/Junction,3,False,False,False
+294,Mixing/Junction,3,False,False,False
+295,Terminal,1,False,False,False
+296,Terminal,1,False,False,False
+297,Mixing/Junction,3,False,False,False
+298,Terminal,1,False,False,False
+299,Terminal,1,False,False,False
+300,Mixing/Junction,3,False,False,False
+301,Mixing/Junction,3,False,False,False
+302,Terminal,1,False,False,False
+303,Connection,2,False,False,False
+304,"Terminal, Consumer/Outlet",1,False,True,False
+305,Mixing/Junction,3,False,False,False
+306,Mixing/Junction,3,False,False,False
+307,"Terminal, Consumer/Outlet",1,False,True,False
+308,"Terminal, Consumer/Outlet",1,False,True,False
+309,"Terminal, Consumer/Outlet",1,False,True,False
+310,Mixing/Junction,3,False,False,False
+311,"Terminal, Consumer/Outlet",1,False,True,False
+312,Mixing/Junction,3,False,False,False
+313,"Terminal, Consumer/Outlet",1,False,True,False
+314,Connection,2,False,False,False
+315,Mixing/Junction,3,False,False,False
+316,Terminal,1,False,False,False
+317,Mixing/Junction,3,False,False,False
+318,Mixing/Junction,3,False,False,False
+319,Mixing/Junction,3,False,False,False
+320,Mixing/Junction,3,False,False,False
+321,Mixing/Junction,3,False,False,False
+322,Mixing/Junction,3,False,False,False
+323,"Terminal, Consumer/Outlet",1,False,True,False
+324,"Terminal, Consumer/Outlet",1,False,True,False
+325,Mixing/Junction,3,False,False,False
+326,Mixing/Junction,3,False,False,False
+327,Mixing/Junction,3,False,False,False
+328,Mixing/Junction,3,False,False,False
+329,Terminal,1,False,False,False
+330,Terminal,1,False,False,False
+331,Mixing/Junction,3,False,False,False
+332,Mixing/Junction,3,False,False,False
+333,Mixing/Junction,3,False,False,False
+334,Terminal,1,False,False,False
+335,Terminal,1,False,False,False
+336,Terminal,1,False,False,False
+337,Terminal,1,False,False,False
+338,Mixing/Junction,3,False,False,False
+339,Mixing/Junction,3,False,False,False
+340,Connection,2,False,False,False
+341,Connection,2,False,False,False
+342,Connection,2,False,False,False
+343,Connection,2,False,False,False
+344,Connection,2,False,False,False
+345,"Connection, Pressure Measurement",2,False,False,True
+346,"Connection, Temperature Measurement",2,False,False,True
+347,"Connection, Pressure Measurement, Temperature Measurement",2,False,False,True
+348,"Connection, Pressure Measurement, Temperature Measurement",2,False,False,True
+349,"Connection, Pressure Measurement",2,False,False,True
+350,Connection,2,False,False,False
+351,Connection,2,False,False,False
+352,"Connection, Pressure Measurement, Temperature Measurement",2,False,False,True
+353,Connection,2,False,False,False
+354,Connection,2,False,False,False
+355,Connection,2,False,False,False
+356,Connection,2,False,False,False
+357,"Connection, Pressure Measurement, Temperature Measurement",2,False,False,True
+358,"Connection, Pressure Measurement, Temperature Measurement",2,False,False,True
+359,"Connection, Pressure Measurement, Temperature Measurement",2,False,False,True
+360,Connection,2,False,False,False
+361,"Connection, Pressure Measurement",2,False,False,True
+362,Connection,2,False,False,False
+363,Connection,2,False,False,False
+364,Connection,2,False,False,False
+365,Connection,2,False,False,False
+366,Connection,2,False,False,False
+367,Connection,2,False,False,False
+368,Connection,2,False,False,False
+369,"Terminal, Consumer/Outlet",1,False,True,False
+370,"Terminal, Consumer/Outlet",1,False,True,False
+371,Connection,2,False,False,False
+372,Mixing/Junction,3,False,False,False
+373,Mixing/Junction,3,False,False,False
+374,Connection,2,False,False,False
+375,Mixing/Junction,3,False,False,False
+376,Connection,2,False,False,False
+377,Connection,2,False,False,False
+378,Mixing/Junction,3,False,False,False
+379,"Terminal, Consumer/Outlet",1,False,True,False
+380,"Terminal, Consumer/Outlet",1,False,True,False
+381,Mixing/Junction,3,False,False,False
+382,"Terminal, Consumer/Outlet",1,False,True,False
+383,"Terminal, Consumer/Outlet",1,False,True,False
+384,Mixing/Junction,3,False,False,False
+385,Connection,2,False,False,False
+386,Connection,2,False,False,False
+387,Connection,2,False,False,False
+388,Connection,2,False,False,False
+389,"Terminal, Consumer/Outlet",1,False,True,False
+390,"Terminal, Consumer/Outlet",1,False,True,False
+391,Connection,2,False,False,False
+392,Connection,2,False,False,False
+393,Terminal,1,False,False,False
+394,Terminal,1,False,False,False
+395,"Connection, Pressure Measurement",2,False,False,True
+396,"Connection, Pressure Measurement",2,False,False,True
+397,"Terminal, Consumer/Outlet",1,False,True,False
+398,Mixing/Junction,3,False,False,False
+399,Mixing/Junction,3,False,False,False
+400,"Terminal, Consumer/Outlet",1,False,True,False
+401,Connection,2,False,False,False
+402,Connection,2,False,False,False
+403,Mixing/Junction,3,False,False,False
+404,"Terminal, Consumer/Outlet",1,False,True,False
+405,"Terminal, Consumer/Outlet",1,False,True,False
+406,Mixing/Junction,3,False,False,False
+407,Mixing/Junction,3,False,False,False
+408,Mixing/Junction,3,False,False,False
+409,Mixing/Junction,3,False,False,False
+410,"Terminal, Consumer/Outlet",1,False,True,False
+411,"Terminal, Consumer/Outlet",1,False,True,False
+412,"Terminal, Consumer/Outlet",1,False,True,False
+413,"Terminal, Consumer/Outlet",1,False,True,False
+414,Mixing/Junction,3,False,False,False
+415,"Terminal, Consumer/Outlet",1,False,True,False
+416,Mixing/Junction,3,False,False,False
+417,"Terminal, Consumer/Outlet",1,False,True,False
+418,Mixing/Junction,3,False,False,False
+419,Connection,2,False,False,False
+420,Connection,2,False,False,False
+421,Mixing/Junction,3,False,False,False
+422,Terminal,1,False,False,False
+423,Terminal,1,False,False,False
+424,Mixing/Junction,3,False,False,False
+425,Connection,2,False,False,False
+426,Connection,2,False,False,False
+427,Connection,2,False,False,False
+428,Connection,2,False,False,False
+429,"Terminal, Consumer/Outlet",1,False,True,False
+430,"Terminal, Consumer/Outlet",1,False,True,False
+431,Connection,2,False,False,False
+432,Connection,2,False,False,False
+433,"Terminal, Consumer/Outlet",1,False,True,False
+434,"Terminal, Consumer/Outlet",1,False,True,False
+435,Connection,2,False,False,False
+436,Connection,2,False,False,False
+437,Mixing/Junction,3,False,False,False
+438,Mixing/Junction,3,False,False,False
+439,Mixing/Junction,3,False,False,False
+440,Mixing/Junction,3,False,False,False
+441,Mixing/Junction,3,False,False,False
+442,Mixing/Junction,3,False,False,False
+443,Connection,2,False,False,False
+444,"Terminal, Consumer/Outlet",1,False,True,False
+445,"Terminal, Consumer/Outlet",1,False,True,False
+446,"Terminal, Consumer/Outlet",1,False,True,False
+447,"Terminal, Consumer/Outlet",1,False,True,False
+448,"Terminal, Consumer/Outlet",1,False,True,False
+449,"Terminal, Consumer/Outlet",1,False,True,False
+450,"Terminal, Consumer/Outlet",1,False,True,False
+451,Connection,2,False,False,False
+452,"Terminal, Consumer/Outlet",1,False,True,False
+453,Mixing/Junction,3,False,False,False
+454,"Terminal, Consumer/Outlet",1,False,True,False
+455,Mixing/Junction,3,False,False,False
+456,"Terminal, Consumer/Outlet",1,False,True,False
+457,Mixing/Junction,3,False,False,False
+458,"Terminal, Consumer/Outlet",1,False,True,False
+459,Mixing/Junction,3,False,False,False
+460,"Terminal, Consumer/Outlet",1,False,True,False
+461,Mixing/Junction,3,False,False,False
+462,Mixing/Junction,3,False,False,False
+463,Mixing/Junction,3,False,False,False
+464,"Terminal, Consumer/Outlet",1,False,True,False
+465,"Terminal, Consumer/Outlet",1,False,True,False
+466,Mixing/Junction,3,False,False,False
+467,Mixing/Junction,3,False,False,False
+468,"Terminal, Consumer/Outlet",1,False,True,False
+469,"Terminal, Consumer/Outlet",1,False,True,False
+470,Mixing/Junction,3,False,False,False
+471,Connection,2,False,False,False
+472,"Connection, Temperature Measurement",2,False,False,True
+473,Connection,2,False,False,False
+474,Mixing/Junction,3,False,False,False
+475,Terminal,1,False,False,False
+476,Terminal,1,False,False,False
+477,Mixing/Junction,3,False,False,False
+478,Mixing/Junction,3,False,False,False
+479,Terminal,1,False,False,False
+480,Terminal,1,False,False,False
+481,Mixing/Junction,3,False,False,False
+482,Mixing/Junction,3,False,False,False
+483,Connection,2,False,False,False
+484,Connection,2,False,False,False
+485,"Terminal, Consumer/Outlet",1,False,True,False
+486,"Terminal, Consumer/Outlet",1,False,True,False
+487,Connection,2,False,False,False
+488,Connection,2,False,False,False
+489,Mixing/Junction,3,False,False,False
+490,Mixing/Junction,3,False,False,False
+491,Connection,2,False,False,False
+492,Mixing/Junction,3,False,False,False
+493,Terminal,1,False,False,False
+494,"Terminal, Consumer/Outlet",1,False,True,False
+495,"Terminal, Consumer/Outlet",1,False,True,False
+496,Mixing/Junction,3,False,False,False
+497,Terminal,1,False,False,False
+498,Connection,2,False,False,False
+499,Mixing/Junction,3,False,False,False
+500,Mixing/Junction,3,False,False,False
+501,Mixing/Junction,3,False,False,False
+502,"Terminal, Consumer/Outlet",1,False,True,False
+503,"Terminal, Consumer/Outlet",1,False,True,False
+504,Mixing/Junction,3,False,False,False
+505,Mixing/Junction,3,False,False,False
+506,Mixing/Junction,3,False,False,False
+507,Connection,2,False,False,False
+508,"Terminal, Consumer/Outlet",1,False,True,False
+509,"Terminal, Consumer/Outlet",1,False,True,False
+510,"Terminal, Consumer/Outlet",1,False,True,False
+511,"Terminal, Consumer/Outlet",1,False,True,False
+512,Connection,2,False,False,False
+513,"Terminal, Consumer/Outlet",1,False,True,False
+514,Mixing/Junction,3,False,False,False
+515,"Terminal, Consumer/Outlet",1,False,True,False
+516,Mixing/Junction,3,False,False,False
+517,Mixing/Junction,3,False,False,False
+518,Mixing/Junction,3,False,False,False
+519,Connection,2,False,False,False
+520,"Terminal, Consumer/Outlet",1,False,True,False
+521,"Terminal, Consumer/Outlet",1,False,True,False
+522,Connection,2,False,False,False
+523,Mixing/Junction,3,False,False,False
+524,Mixing/Junction,3,False,False,False
+525,Terminal,1,False,False,False
+526,Terminal,1,False,False,False
+527,Mixing/Junction,3,False,False,False
+528,Connection,2,False,False,False
+529,"Terminal, Consumer/Outlet",1,False,True,False
+530,"Terminal, Consumer/Outlet",1,False,True,False
+531,Connection,2,False,False,False
+532,Connection,2,False,False,False
+533,Connection,2,False,False,False
+534,Connection,2,False,False,False
+535,Connection,2,False,False,False
+536,Connection,2,False,False,False
+537,Connection,2,False,False,False
+538,Connection,2,False,False,False
+539,Terminal,1,False,False,False
+540,Terminal,1,False,False,False
+541,Connection,2,False,False,False
+542,Mixing/Junction,3,False,False,False
+543,"Terminal, Consumer/Outlet",1,False,True,False
+544,"Terminal, Consumer/Outlet",1,False,True,False
+545,Mixing/Junction,3,False,False,False
+546,Mixing/Junction,3,False,False,False
+547,Mixing/Junction,3,False,False,False
+548,Mixing/Junction,3,False,False,False
+549,"Terminal, Consumer/Outlet",1,False,True,False
+550,"Terminal, Consumer/Outlet",1,False,True,False
+551,Mixing/Junction,3,False,False,False
+552,Mixing/Junction,3,False,False,False
+553,"Terminal, Consumer/Outlet",1,False,True,False
+554,"Terminal, Consumer/Outlet",1,False,True,False
+555,Mixing/Junction,3,False,False,False
+556,Mixing/Junction,3,False,False,False
+557,"Terminal, Consumer/Outlet",1,False,True,False
+558,"Terminal, Consumer/Outlet",1,False,True,False
+559,Mixing/Junction,3,False,False,False
+560,Mixing/Junction,3,False,False,False
+561,"Terminal, Consumer/Outlet",1,False,True,False
+562,"Terminal, Consumer/Outlet",1,False,True,False
+563,Mixing/Junction,3,False,False,False
+564,Mixing/Junction,3,False,False,False
+565,Terminal,1,False,False,False
+566,Terminal,1,False,False,False
+567,Mixing/Junction,3,False,False,False
+568,Mixing/Junction,3,False,False,False
+569,Mixing/Junction,3,False,False,False
+570,Connection,2,False,False,False
+571,Connection,2,False,False,False
+572,Connection,2,False,False,False
+573,Connection,2,False,False,False
+574,Terminal,1,False,False,False
+575,Connection,2,False,False,False
+576,Terminal,1,False,False,False
+577,Connection,2,False,False,False
+578,Connection,2,False,False,False
+579,Connection,2,False,False,False
+580,Mixing/Junction,3,False,False,False
+581,Mixing/Junction,3,False,False,False
+582,Terminal,1,False,False,False
+583,Terminal,1,False,False,False
+584,Mixing/Junction,3,False,False,False
+585,Terminal,1,False,False,False
+586,Terminal,1,False,False,False
+587,Mixing/Junction,3,False,False,False
+588,Mixing/Junction,3,False,False,False
+589,Mixing/Junction,3,False,False,False
+590,Terminal,1,False,False,False
+591,Terminal,1,False,False,False
+592,Connection,2,False,False,False
+593,Connection,2,False,False,False
+594,Mixing/Junction,3,False,False,False
+595,Mixing/Junction,3,False,False,False
+596,Connection,2,False,False,False
+597,Terminal,1,False,False,False
+598,Mixing/Junction,3,False,False,False
+599,Terminal,1,False,False,False
+600,Mixing/Junction,3,False,False,False
+601,Terminal,1,False,False,False
+602,Mixing/Junction,3,False,False,False
+603,Terminal,1,False,False,False
+604,Terminal,1,False,False,False
+605,Terminal,1,False,False,False
+606,Terminal,1,False,False,False
+607,Terminal,1,False,False,False
+608,Terminal,1,False,False,False
+609,Terminal,1,False,False,False
+610,Mixing/Junction,3,False,False,False
+611,Mixing/Junction,3,False,False,False
+612,Mixing/Junction,3,False,False,False
+613,Connection,2,False,False,False
+614,Mixing/Junction,3,False,False,False
+615,Mixing/Junction,3,False,False,False
+616,Connection,2,False,False,False
+617,Connection,2,False,False,False
+618,Connection,2,False,False,False

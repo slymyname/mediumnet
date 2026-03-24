@@ -1,0 +1,12 @@
+{
+    "nodes": {
+        "Min Pressure (Supply)": 10,
+        "Max Pressure (Supply)": 12,
+        "Min Pressure (Return)": 1,
+        "Max Pressure (Return)": 18
+    },
+    "pipes": {
+        "Min Mass Flow": 4,
+        "Max Mass Flow": 0
+    }
+}
